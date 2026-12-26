@@ -1,3 +1,6 @@
+//go:build !windows && !linux && !unix && !darwin
+// +build !windows,!linux,!unix,!darwin
+
 package connections
 
 func Register(name string) {
