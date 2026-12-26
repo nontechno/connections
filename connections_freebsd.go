@@ -1,5 +1,4 @@
-//go:build unix && !linux
-// +build unix,!linux
+//go:build freebsd
 
 package connections
 

@@ -1,5 +1,4 @@
-//go:build !windows && !linux && !unix && !darwin
-// +build !windows,!linux,!unix,!darwin
+//go:build !windows && !linux && !freebsd && !darwin
 
 package connections
 

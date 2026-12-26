@@ -1,5 +1,4 @@
-//go:build linux && !unix
-// +build linux,!unix
+//go:build linux
 
 package connections
 
